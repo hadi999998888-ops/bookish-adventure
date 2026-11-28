@@ -1,0 +1,79 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#030406">
+<meta name="color-scheme" content="dark">
+<title>Alpan 7007 — доступ по заявке</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="gate.css">
+</head>
+<body>
+<main class="wrap">
+
+  <header class="head">
+    <div class="brandline">
+      <span class="mark">A7</span>
+      <div>
+        <p class="brand">Alpan<b>7007</b></p>
+        <p class="sub">пульт спецсигналов</p>
+      </div>
+    </div>
+    <span class="pill"><i></i> закрытый доступ</span>
+  </header>
+
+  <section id="viewForm" class="card" hidden="">
+    <h1>Заявка на доступ</h1>
+    <p class="lead">Пульт открывается по заявке. Отправь её — владелец подтвердит, и доступ откроется на этом устройстве автоматически.</p>
+
+    <form id="reqForm" novalidate="">
+      <label class="field">
+        <span>Имя</span>
+        <input id="fName" type="text" maxlength="60" placeholder="Как тебя зовут" autocomplete="name" required="">
+      </label>
+      <label class="field">
+        <span>Контакт</span>
+        <input id="fContact" type="text" maxlength="120" placeholder="Telegram, телефон или e-mail" autocomplete="off" required="">
+      </label>
+      <label class="field">
+        <span>Комментарий <em>(не обязательно)</em></span>
+        <textarea id="fNote" rows="3" maxlength="400" placeholder="Зачем нужен доступ"></textarea>
+      </label>
+      <button id="sendBtn" class="primary" type="submit">Отправить заявку</button>
+      <p class="err" id="formErr" role="alert"></p>
+    </form>
+
+    <p class="foot">Или напрямую: <a id="ownerLink" href="manifest.webmanifest">владелец</a></p>
+  </section>
+
+  <section id="viewWait" class="card" hidden="">
+    <div class="status-icon wait"><span class="dot"></span></div>
+    <h1>Заявка отправлена</h1>
+    <p class="lead">Ждём подтверждения. Страница обновится сама, как только доступ откроют — ничего перезагружать не надо.</p>
+    <p class="meta" id="waitMeta"></p>
+    <div class="progress"><i></i></div>
+    <button id="cancelBtn" class="ghost" type="button">Изменить данные заявки</button>
+  </section>
+
+  <section id="viewRejected" class="card" hidden="">
+    <div class="status-icon no">×</div>
+    <h1>Заявка отклонена</h1>
+    <p class="lead">Доступ по этой заявке не открыт. Можно отправить новую или написать владельцу напрямую.</p>
+    <a class="primary" id="rejLink" href="manifest.webmanifest">Написать владельцу</a>
+    <button id="againBtn" class="ghost" type="button">Отправить заново</button>
+  </section>
+
+  <section id="viewOk" class="card" hidden="">
+    <div class="status-icon ok">✓</div>
+    <h1>Доступ открыт</h1>
+    <p class="lead">Владелец подтвердил заявку. Открываю пульт…</p>
+    <a class="primary" href="access.html">Открыть пульт</a>
+  </section>
+
+  <p class="legal">Развлекательный симулятор звуков СГУ. Не является оборудованием для подачи специальных сигналов.</p>
+</main>
+<script src="gate.js"></script>
+
+
+</body></html>
